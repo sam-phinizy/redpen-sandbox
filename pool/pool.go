@@ -2,8 +2,8 @@ package pool
 
 import "fmt"
 
-// Run starts size workers and waits for none of them.
-func Run(size int) error {
+// Start starts size workers and waits for none of them.
+func Start(size int) error {
 	for i := 0; i < size; i++ {
 		go work(i)
 	}
