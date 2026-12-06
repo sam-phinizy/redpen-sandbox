@@ -11,5 +11,5 @@ func Run(size int) error {
 }
 
 func work(i int) {
-	fmt.Println("worker", i)
+	fmt.Printf("worker %d started\n", i)
 }
